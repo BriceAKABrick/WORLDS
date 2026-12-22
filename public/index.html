@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>WORLDS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="description" content="Dig, build and dress up in worlds you name yourself.">
+<meta name="theme-color" content="#17212b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="WORLDS">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon-192.png"><link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+
+<main id="home" class="screen">
+  <h1><canvas id="logo" role="img" aria-label="WORLDS"></canvas></h1>
+  <div class="homebar">
+    <button id="dress" class="dress" aria-label="Change your look"><canvas id="mini" width="72" height="92"></canvas><span>Outfit</span></button>
+    <form id="enter">
+      <label for="wname">World name</label>
+      <div class="row"><input id="wname" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="18" enterkeyhint="go"><button class="primary" type="submit">Enter</button></div>
+      <p id="wnote">Every name is a different world. Try your own.</p>
+      <div id="recent"></div>
+    </form>
+  </div>
+</main>
+
+<div id="hud" class="screen" hidden>
+  <div class="tl"><div class="chip" id="place"></div><div class="chip soft" id="date"></div></div>
+  <div class="tr"><button id="bBag" aria-label="Bag and crafting"></button><button id="bWear" aria-label="Outfit"></button><button id="bMenu" aria-label="Menu"></button></div>
+  <div id="pad" data-dir="0" aria-hidden="true"><i></i><i></i></div>
+  <div id="hot"></div>
+  <div class="acts"><button id="bLayer" aria-label="Dig back walls" aria-pressed="false"></button><button id="bDown" aria-label="Drop down"></button><button id="bJump" aria-label="Jump"></button></div>
+</div>
+
+<div id="panel" class="screen" hidden></div>
+<div id="toast" role="status"></div>
+<div id="turn"><div class="phone"></div><p>Turn your phone sideways to play</p></div>
+<script type="module" src="/js/client/main.js"></script>
+</body>
+</html>
